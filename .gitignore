@@ -1,0 +1,18 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.bak
+*.log
+
+# Excel originales (los datos ya están embebidos en index.html)
+*.xlsx
+*.xls
+*.csv
+
+# Carpetas de editores
+.vscode/
+.idea/
